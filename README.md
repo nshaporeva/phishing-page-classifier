@@ -2,7 +2,7 @@
 
 A small command-line tool that asks open-source LLMs whether a web page is a scam copy of a brand, and compares two models by verdict, speed and cost.
 
-It works with any OpenAI-compatible API. I built it for [Nebius Token Factory](https://tokenfactory.nebius.com).
+It works with any OpenAI-compatible API. I ran it on [Nebius Token Factory](https://tokenfactory.nebius.com).
 
 ## Why
 
@@ -63,10 +63,6 @@ python classify.py --brand "Acme Pay" --official-domain acmepay.example \
 ```
 
 To get cost estimates, copy `prices.example.json`, put in the prices per 1M tokens for your models, and add `--prices prices.json`.
-
-## Results
-
-Run pending. I will add the comparison table and my notes here after the first real run.
 
 ## Limitations
 
