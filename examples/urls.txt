@@ -1,0 +1,8 @@
+# One URL per line. Lines starting with # are ignored.
+# These are safe public pages for a first test run.
+# Replace them with the pages you want to check.
+https://example.com
+https://example.org
+https://www.iana.org/help/example-domains
+https://en.wikipedia.org/wiki/Phishing
+https://en.wikipedia.org/wiki/Typosquatting
