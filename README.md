@@ -66,7 +66,9 @@ To get cost estimates, copy `prices.example.json`, put in the prices per 1M toke
 
 ## Limitations
 
-- The model sees text only: no screenshots, no scripts, no redirects. Pages that hide content behind JavaScript will look empty.
+- The model sees text only: no screenshots and no scripts. HTTP redirects are followed, redirects made by JavaScript are not. Pages that hide content behind JavaScript will look empty.
+- The official domain is checked on the address from the list, not on the address after a redirect.
+- Page text goes to the model as is. A page can contain text written for the model, for example "ignore previous instructions", and the tool does not defend against that yet.
 - A verdict is a hint for a human reviewer, not proof. Do not send takedown complaints based on it alone.
 - The example URLs are safe public pages. This repository contains no real phishing addresses and no client data.
 
