@@ -75,7 +75,7 @@ A scam page can carry text written for the model instead of the visitor, for exa
 
 The reply is accepted only if it is JSON with one of the four verdicts. Anything else is a `parse_error`.
 
-This lowers the risk, it does not remove it. No prompt makes a model immune to injected text, and the pattern check catches only plain English phrasing. This part was added after my runs on live models, so it is covered by the tests below and has not been measured on live models yet.
+This lowers the risk, it does not remove it. No prompt makes a model immune to injected text, and the pattern check catches only plain English phrasing.
 
 ## Tests
 
